@@ -1,0 +1,134 @@
+/* Import font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* === ANIMATED COLOR BACKGROUND === */
+body {
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #b0c9ff;
+}
+
+.background {
+    position: absolute;
+    width: 120%;
+    height: 120%;
+    background: url('https://i.ibb.co/h9cf7Qy/abstract-bg.gif');
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px) brightness(0.8);
+    z-index: -1;
+}
+
+/* === LOGIN BOX STYLING === */
+.login-box {
+    width: 420px;
+    padding: 45px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    color: #000000;
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* === INPUT GROUP === */
+.input-group {
+    width: 100%;
+    position: relative;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.input-group label {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 35px 10px 5px;
+    border: none;
+    border-bottom: 2px solid #ffffff;
+    background: transparent;
+    color: #000000;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-bottom: 2px solid #000000;
+}
+
+.input-group .icon {
+    position: absolute;
+    right: 5px;
+    top: 32px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* === OPTIONS (Remember me + Forgot password) === */
+.options {
+    margin-top: -10px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.options input {
+    margin-right: 5px;
+}
+
+.options a {
+    color: #0f0f0f;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
+
+/* === LOGIN BUTTON === */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    transform: scale(1.05);
+    background: #ffffff;
+}
+
+/* === REGISTER LINK === */
+.register-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
